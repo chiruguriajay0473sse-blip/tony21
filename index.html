@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 Happy Birthday Tonyyy 🎉</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<!-- INTRO -->
+
+<section id="intro" class="scene active">
+
+    <div class="glass-card">
+
+        <h1 class="main-title">
+            🎉 Happy Birthday Tonyyy 🎉
+        </h1>
+
+        <div id="typing"></div>
+
+        <p class="birthday-text">
+            May your life be filled with happiness,
+            success, laughter, love, good health,
+            and unforgettable memories.
+        </p>
+
+        <button id="startBtn">
+            Start Celebration 🎂
+        </button>
+
+    </div>
+
+</section>
+
+<!-- GAME -->
+
+<section id="gameScene" class="scene">
+
+    <div class="game-ui">
+
+        <h2>🎯 Catch Shinchan!</h2>
+
+        <div class="score">
+            Score:
+            <span id="score">0</span>/10
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+    </div>
+
+    <div id="shinchan">
+        <img src="shinchan.gif" alt="Shinchan">
+    </div>
+
+</section>
+
+<!-- BIRTHDAY CARD -->
+
+<section id="cardScene" class="scene">
+
+    <div class="glass-card birthday-card">
+
+        <h1>
+            🎉 Happy Birthday Tonyyy 🎉
+        </h1>
+
+        <p>
+            Dear Tonyyy,<br><br>
+
+            May your birthday be filled with happiness,
+            success, laughter, love and unforgettable memories.<br><br>
+
+            Wishing you endless joy and prosperity in life ❤️
+        </p>
+
+        <button id="showCakeBtn">
+            See Your Cake 🎂
+        </button>
+
+    </div>
+
+</section>
+
+<!-- CAKE -->
+
+<section id="cakeScene" class="scene">
+
+    <img
+        src="shinchan.gif"
+        class="cake-shinchan"
+        alt="Shinchan">
+
+    <h2 class="cake-title">
+        Shinchan Brought Your Cake 🎂
+    </h2>
+
+    <div class="cake">
+
+        <div class="layer top"></div>
+        <div class="layer middle"></div>
+        <div class="layer bottom"></div>
+
+        <div class="candles">
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="countdown">
+        5
+    </div>
+
+    <button id="cutCakeBtn">
+        Cut Cake 🔪
+    </button>
+
+</section>
+
+<!-- CELEBRATION -->
+
+<section id="celebrationScene" class="scene">
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="final-message">
+
+        <h1>
+            🎉 Happy Birthday Tonyyy 🎉
+        </h1>
+
+        <p>
+
+            May your life be filled with happiness,
+            success, love, laughter, good health,
+            and unforgettable memories.
+
+            <br><br>
+
+            May every dream come true and every day
+            bring new reasons to smile.
+
+            <br><br>
+
+            Wishing you an amazing year ahead filled
+            with joy and prosperity ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
